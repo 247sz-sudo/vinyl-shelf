@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "demo",
+      "email": "demo@vinyl.local",
+      "password": "demo123"
+    }
+  ],
+  "records": [
+    {
+      "id": "1",
+      "userId": "1",
+      "title": "Kind of Blue",
+      "artist": "Miles Davis",
+      "year": 1959,
+      "genre": "Jazz",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/9c/MilesDavisKindofBlue.jpg",
+      "rating": 5,
+      "notes": "Picked this up at a flea market. My first real jazz record.",
+      "dateAdded": "2024-02-11"
+    },
+    {
+      "id": "2",
+      "userId": "1",
+      "title": "Rumours",
+      "artist": "Fleetwood Mac",
+      "year": 1977,
+      "genre": "Rock",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/FMacRumours.PNG",
+      "rating": 5,
+      "notes": "Side B still plays cleaner than any reissue I've heard.",
+      "dateAdded": "2024-03-02"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "title": "In Rainbows",
+      "artist": "Radiohead",
+      "year": 2007,
+      "genre": "Alternative",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/In_Rainbows_Official_Cover.png",
+      "rating": 4,
+      "notes": "The Nude bassline is a workout for the speakers.",
+      "dateAdded": "2024-04-18"
+    },
+    {
+      "id": "4",
+      "userId": "1",
+      "title": "Back to Black",
+      "artist": "Amy Winehouse",
+      "year": 2006,
+      "genre": "Soul",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/Amy_Winehouse_-_Back_to_Black_%28album%29.png",
+      "rating": 5,
+      "notes": "",
+      "dateAdded": "2024-05-22"
+    },
+    {
+      "id": "5",
+      "userId": "1",
+      "title": "The Dark Side of the Moon",
+      "artist": "Pink Floyd",
+      "year": 1973,
+      "genre": "Rock",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Dark_Side_of_the_Moon.png",
+      "rating": 4,
+      "notes": "Birthday gift. The gatefold is gorgeous.",
+      "dateAdded": "2024-06-09"
+    },
+    {
+      "id": "6",
+      "userId": "1",
+      "title": "Channel Orange",
+      "artist": "Frank Ocean",
+      "year": 2012,
+      "genre": "R&B",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/Channel_ORANGE.jpg",
+      "rating": 5,
+      "notes": "Pyramids still hits at 2am.",
+      "dateAdded": "2024-08-01"
+    }
+  ]
+}
